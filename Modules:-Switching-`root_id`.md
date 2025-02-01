@@ -19,5 +19,9 @@ This should display current information about the root ID and its associated mod
 Click on "See List of all roots". Note the number assigned to each root (0-based indexing).
 
 #### Switching Root IDs
-Create/Modify the magic comment on the same line as `pub fn build(b: *std.Build) void { // $ls root_id [root ID]`, specifying the new root ID.<br>
+Create/Modify the magic comment on the same line as `pub fn build(b: *std.Build) void { // $ls root_id [root ID]`, specifying the new root ID, eg:
+
+```zig
+pub fn build(b: *std.Build) void { // $ls root_id 1
+```
 Re-hover over the build function to confirm that changes have taken effect without needing to save or keep the file open.
