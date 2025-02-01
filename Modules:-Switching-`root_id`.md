@@ -16,7 +16,7 @@ pub fn build(b: *std.Build) void { // $ls root_id [root ID]
 This should display current information about the root ID and its associated modules.
 
 #### To View All Roots
-Click on "See List of all roots". Note the number assigned to each root (0-based indexing).
+Click on "See List of all roots" in the hover popup. Note the number assigned to each root (0-based indexing).
 
 #### Switching Root IDs
 Create/Modify the magic comment on the same line as `pub fn build(b: *std.Build) void { // $ls root_id [root ID]`, specifying the new root ID, eg:
