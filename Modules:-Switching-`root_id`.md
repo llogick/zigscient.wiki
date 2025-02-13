@@ -57,3 +57,5 @@ Create/Modify the magic comment on the same line as `pub fn build(b: *std.Build)
 pub fn build(b: *std.Build) void { // $ls root_id 1
 ```
 Re-hover over the build function to confirm that changes have taken effect without needing to save or keep the file open.
+
+[zigscient-root_id.webm](https://github.com/user-attachments/assets/18d1d2c0-4353-4d5e-9306-31bbf859e5c9)
